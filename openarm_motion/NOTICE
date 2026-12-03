@@ -1,0 +1,4 @@
+The MIT CAN frame layout in protocol.py is adapted from the user's OpenArm CAN
+source, Copyright 2025 Enactic, Inc., licensed under Apache License 2.0.
+The joint gains and robot descriptions retain the user's verified OpenArm model.
+The source archives and original package license files remain in the workspace.

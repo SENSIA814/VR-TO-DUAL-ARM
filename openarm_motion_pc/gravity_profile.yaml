@@ -1,0 +1,19 @@
+# Archived ordinary position-control preset, ordered J1 through J7.
+# The model uses the current V2 arm, pinch gripper and both moving fingers.
+limits_nm: [54, 54, 28, 28, 10, 10, 10]
+left:
+  directions: [1, 1, 1, 1, 1, 1, 1]
+  offsets_nm: [0, 0, 0, 0, 0, 0, -0.3]
+right:
+  directions: [1, 1, 1, 1, 1, 1, 1]
+  offsets_nm: [0, 0, 0, 0, 0, 0, 0.3]
+
+# Archived bilateral ros2_control xacro and OpenArmHW::write thresholds.
+hand_guiding:
+  gravity_scale: 1.0
+  offsets_nm:
+    openarm_left_joint7: 0.0
+    openarm_right_joint7: 0.0
+  hold_kp_scale: 1.2
+  drag_velocity: 0.15
+  hold_velocity: 0.05

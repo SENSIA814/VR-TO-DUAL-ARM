@@ -1,0 +1,3 @@
+# Generated from ../../meshes.sha256 by fetch_meshes.py.
+*.dae
+*.stl

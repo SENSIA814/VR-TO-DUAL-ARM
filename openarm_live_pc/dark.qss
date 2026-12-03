@@ -1,0 +1,15 @@
+QWidget { background-color: #19212c; color: #dce6f2; }
+QMenuBar, QMenu, QToolBar, QDockWidget::title { background-color: #222e3e; }
+QTreeView, QListView, QTextBrowser, QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+  background-color: #121a25; color: #dce6f2; selection-background-color: #245c74;
+}
+QHeaderView::section { background-color: #253447; color: #dce6f2; border: 1px solid #354457; padding: 4px; }
+QPushButton, QToolButton { background-color: #29394d; border: 1px solid #40536c; border-radius: 3px; padding: 4px 8px; }
+QPushButton:hover, QToolButton:hover { background-color: #37516a; }
+QPushButton:disabled, QToolButton:disabled { color: #7d8ba0; }
+QTabBar::tab { background-color: #243247; padding: 6px 10px; }
+QTabBar::tab:selected { background-color: #33556a; }
+QSplitter::handle { background-color: #354457; }
+QCheckBox { spacing: 5px; }
+QTreeView::item { color: #dce6f2; }
+QToolTip { background-color: #253447; color: #e2edf7; border: 1px solid #4b607a; }

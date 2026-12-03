@@ -1,0 +1,159 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+  Help Height: 0
+  Tree Height: 720
+  Property Tree Widget:
+    Expanded: []
+    Splitter Ratio: 0.67
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Alpha: 0.25
+    Cell Size: 0.1
+    Class: rviz_default_plugins/Grid
+    Color: 160; 160; 164
+    Enabled: true
+    Line Style:
+      Line Width: 0.029999999329447746
+      Value: Lines
+    Name: Grid
+    Normal Cell Count: 0
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Plane: XY
+    Plane Cell Count: 20
+    Reference Frame: <Fixed Frame>
+    Value: true
+  - Class: rviz_default_plugins/RobotModel
+    Name: 实机反馈 · Pinocchio FK
+    Enabled: true
+    Alpha: 1.0
+    Collision Enabled: false
+    Visual Enabled: true
+    Description Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      Depth: 1
+      History Policy: Keep Last
+    TF Prefix: ''
+    Update Interval: 0
+    Value: true
+  - Class: rviz_default_plugins/RobotModel
+    Name: 零位参考（可选）
+    Enabled: false
+    Alpha: 0.25
+    Collision Enabled: false
+    Visual Enabled: true
+    Description Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      Depth: 1
+      History Policy: Keep Last
+    TF Prefix: zero_ref
+    Update Interval: 0
+    Value: false
+  - Class: rviz_default_plugins/MarkerArray
+    Name: 实时连接状态
+    Enabled: true
+    Value: true
+    Namespaces: {}
+    Topic:
+      Value: /openarm/inspection_markers
+      Depth: 5
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  - Class: rviz_default_plugins/MarkerArray
+    Name: 关节正方向轴与角度（可选）
+    Enabled: false
+    Value: false
+    Namespaces: {}
+    Topic:
+      Value: /openarm/joint_axis_markers
+      Depth: 5
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  - Class: moveit_rviz_plugin/PlanningScene
+    Name: MoveIt 双臂场景（只读）
+    Enabled: true
+    Value: true
+    Robot Description: robot_description
+    Planning Scene Topic: /monitored_planning_scene
+    Scene Geometry:
+      Show Scene Geometry: true
+      Scene Alpha: 1.0
+      Scene Color: 50; 230; 50
+      Scene Display Time: 0.05
+    Scene Robot:
+      Robot Alpha: 0.4
+      Show Robot Visual: false
+      Show Robot Collision: false
+  - Class: rviz_default_plugins/Axes
+    Name: left 末端坐标系
+    Enabled: true
+    Value: true
+    Reference Frame: openarm_left_ee_base_link
+    Length: 0.08
+    Radius: 0.004
+    Alpha: 1.0
+  - Class: rviz_default_plugins/Axes
+    Name: right 末端坐标系
+    Enabled: true
+    Value: true
+    Reference Frame: openarm_right_ee_base_link
+    Length: 0.08
+    Radius: 0.004
+    Alpha: 1.0
+  Enabled: true
+  Global Options:
+    Background Color: 25; 31; 42
+    Fixed Frame: world
+    Frame Rate: 30
+  Name: root
+  Tools:
+  - Class: rviz_default_plugins/Interact
+    Hide Inactive Objects: true
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.75
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.05999999865889549
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Focal Point:
+        X: -0.0007150000000002502
+        Y: 0.0
+        Z: 0.349
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05000000074505806
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.009999999776482582
+      Pitch: 0.28
+      Target Frame: world
+      Value: Orbit (rviz_default_plugins)
+      Yaw: 0.75
+    Saved: null
+Window Geometry:
+  Displays:
+    collapsed: false
+  Width: 1500
+  Height: 950
+  Hide Left Dock: false
+  Hide Right Dock: false
+  X: 40
+  Y: 40

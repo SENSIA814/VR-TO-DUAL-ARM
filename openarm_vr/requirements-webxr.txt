@@ -1,0 +1,4 @@
+# The 1.3.5 wheel ships the PICO-tested browser build under teleop_xr/dist.
+teleop-xr==1.3.5
+numpy==1.26.4
+opencv-python==4.11.0.86

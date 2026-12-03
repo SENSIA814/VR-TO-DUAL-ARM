@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>openarm_pinocchio_ik</name><version>0.1.0</version>
+  <description>Seeded bounded Pinocchio IK for OpenArm single and dual arms.</description>
+  <maintainer email="local@example.invalid">OpenArm local</maintainer><license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>moveit_core</depend><depend>pluginlib</depend><depend>rclcpp</depend><depend>pinocchio</depend>
+  <depend>moveit_ros_planning</depend><depend>moveit_msgs</depend>
+  <depend>moveit_ros_visualization</depend><depend>rviz_common</depend>
+  <depend>sensor_msgs</depend><depend>qtbase5-dev</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

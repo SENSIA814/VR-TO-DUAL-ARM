@@ -1,0 +1,5 @@
+<library path="openarm_pinocchio_ik">
+ <class name="openarm_pinocchio_ik/PinocchioIK" type="openarm_pinocchio_ik::PinocchioIK" base_class_type="kinematics::KinematicsBase">
+  <description>Pinocchio SE(3) damped least squares with joint bounds, seeded search and multi-tip dual-arm IK.</description>
+ </class>
+</library>

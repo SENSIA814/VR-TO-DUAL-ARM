@@ -1,0 +1,5 @@
+<library path="gripper_panel">
+  <class name="dual_arm/GripperPanel" type="dual_arm::GripperPanel" base_class_type="rviz_common::Panel">
+    <description>Preview the target opening of each gripper and compare it with joint feedback.</description>
+  </class>
+</library>
